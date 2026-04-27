@@ -28,6 +28,7 @@ export default function Button({ label, theme, onPress }: Props) {
       <Pressable style={styles.button} onPress={() => alert('You pressed a button.')}>
         <Text style={styles.buttonLabel}>{label}</Text>
       </Pressable>
+      
     </View>
   );
 }
